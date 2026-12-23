@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Report a problem · Brick Studio Guide</title>
+<meta name="description" content="Tell us what isn’t working in Brick Studio, and see the problems already solved.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="canonical" href="https://guide.tavix.it/report">
+<link rel="alternate" hreflang="en" href="https://guide.tavix.it/report">
+<link rel="alternate" hreflang="it" href="https://guide.tavix.it/it/report">
+<link rel="alternate" hreflang="x-default" href="https://guide.tavix.it/report">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brick Studio Guide">
+<meta property="og:url" content="https://guide.tavix.it/report">
+<meta property="og:title" content="Report a problem · Brick Studio Guide">
+<meta property="og:description" content="Tell us what isn’t working in Brick Studio, and see the problems already solved.">
+<meta property="og:image" content="https://guide.tavix.it/media/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="BS Guide">
+<link rel="stylesheet" href="/style.css?v=a79ad64c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/icons/mark-512.png" alt="" width="34" height="34"><span>Brick Studio <span>Guide</span></span></a>
+  <nav aria-label="Main">
+    <a href="/#tutorials">Tutorials</a>
+    <a href="/report" aria-current="page">Report a problem</a>
+    <a href="https://studio.tavix.it/">Open the app</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <a href="/report" lang="en" hreflang="en" aria-current="true">EN</a>
+    <a href="/it/report" lang="it" hreflang="it">IT</a>
+  </div>
+</div></header>
+<main id="main">
+<div class="wrap report">
+  <div>
+    <h1>Report a problem</h1>
+    <p>Write in your own words, in English or Italian. A few details are enough.</p>
+    <form id="report" novalidate data-mail="studio@tavix.it" data-endpoint="">
+      <fieldset>
+        <legend>What is it about?</legend>
+        <div class="opts">
+          <label><input type="radio" name="kind" value="Something doesn’t work" checked><span>Something doesn’t work</span></label>
+          <label><input type="radio" name="kind" value="Something looks wrong"><span>Something looks wrong</span></label>
+          <label><input type="radio" name="kind" value="A feature I’d like"><span>A feature I’d like</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label class="lab" for="what">What happened?</label>
+        <textarea class="in" id="what" name="what" maxlength="1500" aria-describedby="what-err what-hint" placeholder="I tapped Create video and…"></textarea>
+        <p class="err" id="what-err" role="alert" hidden>Write at least a few words about what happened.</p>
+        <p class="hint" id="what-hint">What were you doing, and what did you expect to see?</p>
+      </div>
+      <div>
+        <label class="lab" for="device">Device and browser</label>
+        <input class="in" id="device" name="device" maxlength="120" autocomplete="off" placeholder="iPhone 17, Safari">
+        <p class="hint">Filled in from this browser. Change it if the problem is on another device.</p>
+      </div>
+      <div class="acts"><button class="btn" type="submit">Write the email</button></div>
+      <p class="hint">Your mail app opens with the message ready: you can add a screenshot before you send it. Nothing leaves this page by itself.</p>
+    </form>
+    <div class="sent" id="sent" tabindex="-1" hidden>
+      <h2>Your message is ready</h2>
+      <p>Send it from your mail app. If it didn’t open, copy the text and send it to <a href="mailto:studio@tavix.it">studio@tavix.it</a>.</p>
+      <div class="acts">
+        <button class="btn" type="button" id="copy" data-done="Copied" data-fail="Copy not allowed here">Copy the text</button>
+        <button class="btn alt" type="button" id="again">Edit the report</button>
+      </div>
+    </div>
+  </div>
+  <aside class="side">
+    <h2>Already solved</h2>
+    <p class="hint">If you still see one of these, reload the app: updates arrive by themselves.</p>
+    <ul class="known">
+      <li>While a video was being created, Cancel sometimes did not answer.<br><span class="tag">Fixed in 1.67</span></li>
+      <li>On iPhone, a black band stayed at the bottom when the app was opened from the Home Screen.<br><span class="tag">Fixed in 1.67</span></li>
+      <li>On iPhone, Share and Parts list went past the edges of the screen.<br><span class="tag">Fixed in 1.67</span></li>
+      <li>A part you bend or mirror moved to the last building step.<br><span class="tag">Fixed in 1.66</span></li>
+      <li>Separating a submodel lost its inner steps.<br><span class="tag">Fixed in 1.66</span></li>
+      <li>Bent hoses and cables were missing from the exported Studio file.<br><span class="tag">Fixed in 1.66</span></li>
+      <li>Changing a model on two devices, the last save replaced the other without a warning.<br><span class="tag">Fixed in 1.65</span></li>
+      <li>If the graphics memory ran out, the video came out black.<br><span class="tag">Fixed in 1.65</span></li>
+    </ul>
+  </aside>
+</div>
+
+</main>
+<footer><div class="wrap">
+  <nav aria-label="Links">
+    <a href="https://studio.tavix.it/">Brick Studio</a>
+    <a href="https://studio.tavix.it/pricing">Pricing</a>
+    <a href="https://studio.tavix.it/privacy">Privacy</a>
+    <a href="https://studio.tavix.it/terms">Terms</a>
+    <a href="mailto:studio@tavix.it">studio@tavix.it</a>
+  </nav>
+  <p>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this site or Brick Studio.</p>
+</div></footer>
+<script src="/site.js?v=ee898e8d" defer></script>
+</body>
+</html>
